@@ -66,6 +66,9 @@ A Link to the Past:
     - Bombless Start
     - Tile Shuffle
 ANIMAL WELL:
+    - ANIMAL WELL
+    - Locations
+    - Name
     - Goal
     - Key Ring
     - Matchbox
@@ -626,15 +629,6 @@ Donkey Kong Country 2:
     - Rattly Palette
     - Squawks Palette
     - Quawks Palette
-Donkey Kong Country 3:
-    - Donkey Kong Country 3
-    - Locations
-    - Name
-    - Goal
-    - Krematoa Bonus Coins Cost
-    - Percentage of Banana Birds
-    - KONGsanity
-    - Level Shuffle
 DOOM 1993:
     - DOOM 1993
     - Locations
@@ -821,7 +815,6 @@ Funi Raccoon Game:
     - Eurosanity
     - Jewelsanity
     - Hatsanity
-    - Dumpster Weight Blocking
     - Lugh Quest Locking
     - Trap Toggle
     - Museum Threshold
@@ -1208,7 +1201,6 @@ Manic Miners:
     - Name
     - Victory Condition
     - Target Level Count
-    - Locked Coordinates
     - Target Times Are Locations
     - Target Time Difficulty
     - Crystal Targets Are Locations
@@ -1396,41 +1388,6 @@ Noita:
     - Bosses as Location Checks
     - Extra Orbs
     - Shop Price Reduction
-Ocarina of Time:
-    - Ocarina of Time
-    - Locations
-    - Name
-    - Forest
-    - Kakariko Gate
-    - Open Door of Time
-    - Rainbow Bridge Requirement
-    - Starting Age
-    - Randomize Spawn Positions
-    - Shuffle Boss Entrances
-    - Triforce Hunt
-    - Required Triforce Pieces
-    - MQ Dungeon Mode
-    - MQ Dungeon Count
-    - Medallions Required for Bridge
-    - Dungeon Rewards Required for Bridge
-    - Boss Keys
-    - Ganon's Boss Key
-    - Medallions Required for Ganon's BK
-    - Dungeon Rewards Required for Ganon's BK
-    - Key Rings Mode
-    - Shopsanity
-    - Tokensanity
-    - Scrub Shuffle
-    - Shuffle Child Trade Item
-    - Shuffle Rupees & Hearts
-    - Shuffle Pots
-    - Shuffle Crates
-    - Shuffle Kokiri Sword
-    - Shuffle Ocarinas
-    - Skip Child Stealth
-    - Complete Mask Quest
-    - Adult Trade Sequence Start
-    - Logic Tricks
 Ori and the Blind Forest:
     - Ori and the Blind Forest
     - Locations
@@ -1542,26 +1499,6 @@ Paint:
     - Starting Coins
     - Starting Partner
     - Yoshi Color
-Peggle Deluxe:
-    - Peggle Deluxe
-    - Locations
-    - Name
-    - Goal
-    - Master Count
-    - Level Count
-    - Include Full Clears
-    - Maximum Starting Ball Count
-    - Useful Item Percentage
-Peggle Nights:
-    - Peggle Nights
-    - Locations
-    - Name
-    - Goal
-    - Master Count
-    - Level Count
-    - Include Full Clears
-    - Maximum Starting Ball Count
-    - Useful Item Percentage
 Pizza Tower:
     - Pizza Tower
     - Locations
@@ -1655,7 +1592,6 @@ Pokemon Black and White:
     - Season Control
     - Modify Item Pool
     - Modify Logic
-    - Adjust Levels
     - Modify Encounter Rates
     - All Pokemon Seen
     - Replace Evolution Methods
@@ -1668,6 +1604,35 @@ Pokemon Crystal:
     - Name
     - Goal
     - Johto Only
+    - Randomize Starting Town
+    - Randomize Entrances
+    - Coupled Entrances
+    - Dexsanity
+    - Johto Trainersanity
+    - Kanto Trainersanity
+    - Rematchsanity
+    - Battle Tower Sanity
+    - Shopsanity
+    - Momsanity
+    - Grasssanity
+    - Randomize Hidden Items
+    - Require Itemfinder
+    - Randomize Berry Trees
+    - Randomize Pokegear
+    - Randomize Pokedex
+    - Randomize Pokemon Requests
+    - Randomize Fly Unlocks
+    - Randomize Bug Catching Contest
+    - Randomize Phone Call Items
+    - Randomize Lucky Number Show
+    - Progressive Rods
+    - Local Items
+    - Item Pool Fill
+    - Add Missing Useful Items
+    - Dark Areas
+    - Require Flash
+    - Flooded Mine
+    - Route 23 Restored
     - Elite Four Requirement
     - Elite Four Count
     - Red Requirement
@@ -1679,17 +1644,7 @@ Pokemon Crystal:
     - Route 44 Access Requirement
     - Route 44 Access Count
     - Magnet Train Access
-    - Vanilla Clair
-    - Randomize Starting Town
-    - Randomize Hidden Items
-    - Require Itemfinder
-    - Item Pool Fill
-    - Add Missing Useful Items
     - Route 32 Access Condition
-    - Dark Areas
-    - Victory Road Access
-    - Kanto Access Requirement
-    - Kanto Access Count
     - Red Gyarados Access
     - Route 2 Access
     - Route 3 Access
@@ -1703,46 +1658,57 @@ Pokemon Crystal:
     - Route 30 Battle
     - South Kanto Access
     - South Kanto Condition
-    - Johto Trainersanity
-    - Kanto Trainersanity
-    - Randomize Wilds
-    - Dexsanity
-    - Shopsanity
-    - Randomize Berry Trees
-    - Randomize Pokedex
-    - Randomize Pokemon Requests
-    - Randomize Phone Calls
-    - Randomize Fly Unlocks
-    - Randomize Bug Catching Contest
-    - Randomize Starters
-    - Encounter Grouping
-    - Randomize Static Pokemon
-    - Level Scaling
-    - Randomize Trades
-    - Randomize Trainer Parties
-    - Randomize Learnsets
-    - Physical/Special Split
-    - Randomize TM Moves
-    - TM Compatibility
-    - HM Compatibility
-    - Randomize Base Stats
-    - Randomize Types
-    - Randomize Palettes
-    - Randomize Music
-    - Early Fly
-    - Require Flash
-    - HM Badge Requirements
+    - Vanilla Event Chains
     - Remove Ilex Forest Cut Tree
     - Saffron Gatehouse Tea
     - East - West Underground
     - Undergrounds Require Power
+    - Lock Kanto Gyms
+    - Randomize Starters
+    - Randomize Wilds
+    - Wild Match Mode
+    - Time of Day Encounters
+    - Encounter Grouping
+    - Randomize Static Pokemon
+    - Randomize Base Stats
+    - Randomize Types
+    - Randomize Type Chart
+    - Randomize Evolution
+    - Randomize Breeding
+    - Randomize Trades
+    - Randomize Trainer Parties
+    - Level Scaling
+    - Level Curve
+    - Randomize Learnsets
+    - Move Learnset Type Bias
+    - Metronome Only
+    - Randomize Moves
+    - Physical/Special Split
+    - Modernise Moves
+    - Modernise Moves Type
+    - Randomize TM Moves
+    - TM Same Type Compatibility
+    - TM Other Type Compatibility
+    - HM Same Type Compatibility
+    - HM Other Type Compatibility
+    - HM Badge Requirements
+    - Field Moves Always Usable
+    - Free Fly Location
+    - Early Fly
     - All Pokemon Seen
+    - Wild Encounter Methods Required
+    - Static Pokemon Required
+    - Trades Required
+    - Evolution Methods Required
+    - Breeding Method Required
+    - Starting Money
+    - Randomize Item Values
+    - Shopsanity Prices
     - Filler Trap Percentage
     - Enable Mischief
-    - Grasssanity
+    - Randomize Music
+    - Modify Palettes
     - Trainer Palette
-    - Progressive Rods
-    - Local Items
 Pokemon Emerald:
     - Pokemon Emerald
     - Locations
@@ -2548,18 +2514,6 @@ Timespinner:
     - Gate Keep
     - Royal Roadblock
     - Pure Torcher
-Tony Hawk's Pro Skater 1 + 2:
-    - Tony Hawk's Pro Skater 1 + 2
-    - Locations
-    - Name
-    - Goal
-    - Skater Count
-    - Level Count
-    - Include Signature Specials
-    - Include Long Tricks
-    - Include Gaps
-    - Gap Count Per Level
-    - Trap Percentage
 TUNIC:
     - TUNIC
     - Locations
