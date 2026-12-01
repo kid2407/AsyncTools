@@ -8,7 +8,7 @@ Dragon Quest IX:
     same_shop_type: 30
     same_region: 30
     same_shop_type_and_region: 30
-  shop_prices:
+  randomize_shop_price:
     vanilla: 10
     global_shared: 45
     global_random: 45
